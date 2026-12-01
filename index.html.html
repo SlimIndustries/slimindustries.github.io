@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slim Industries</title>
+<meta name="description" content="Slim Industries: slim apps, heavy lifting. M.U.L.E. for Android, Slim Reaper and Slim Takes for Windows.">
+<meta property="og:title" content="Slim Industries"><meta property="og:description" content="Slim apps. Heavy lifting."><meta property="og:image" content="https://slimindustries.github.io/assets/social.png"><meta property="og:type" content="website">
+<link rel="icon" href="assets/logo-256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Saira+Condensed:wght@600;700;800&display=swap">
+<style>
+:root{--bg:#0a1030;--surface:#121b4a;--line:#26357f;--text:#eef1ff;--muted:#9aa7e0;--acc:#4d7cff;--accl:#7da0ff;
+--head:"Saira Condensed","Arial Narrow","DejaVu Sans Condensed",Impact,sans-serif;--body:Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 18px/1.6 var(--body);padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+a{color:var(--accl);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accl);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto}
+.top{display:flex;align-items:center;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:14px;font:700 24px var(--head);letter-spacing:.05em;text-transform:uppercase;color:var(--text);text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:8px}
+.top nav{margin-left:auto;display:flex;gap:22px;font-size:16px}
+.top nav a{color:var(--muted);text-decoration:none}.top nav a:hover{color:var(--text)}
+.hero{padding:72px 0 28px}
+h1{font:800 clamp(46px,9vw,84px)/.98 var(--head);text-transform:uppercase;margin:0;letter-spacing:.01em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--acc)}
+.hero p{max-width:540px;color:var(--muted);font-size:20px;margin:20px 0 0}
+.label{font:600 15px var(--head);letter-spacing:.2em;text-transform:uppercase;color:var(--acc);margin:44px 0 14px}
+.card{display:flex;gap:22px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;color:var(--text);text-decoration:none}
+.card:hover{border-color:var(--acc)}
+.card img{width:84px;height:84px;border-radius:16px;flex:none}
+.card h2{font:800 30px var(--head);text-transform:uppercase;letter-spacing:.02em;margin:0;color:var(--accl)}
+.card p{margin:6px 0 0;color:var(--muted)}
+.tag{font:700 15px var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--acc);display:inline-block;margin-top:8px}
+.more{color:var(--muted);margin:16px 0 0;font-size:16px}
+footer{margin-top:80px;padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:15px;display:flex;gap:40px 64px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+footer .l{display:flex;flex-direction:column;gap:6px}
+footer .r{margin:0;line-height:1.5;text-align:right;align-self:flex-end}
+footer b{font:700 18px var(--head);letter-spacing:.05em;text-transform:uppercase;color:var(--text);margin-bottom:4px}
+@media(max-width:520px){.card{flex-direction:column;align-items:flex-start}.top nav{gap:12px;font-size:14px}.brand{font-size:17px;gap:8px;white-space:nowrap;letter-spacing:.03em}.top{gap:10px}.brand img{width:38px;height:38px}}
+</style></head><body>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="./"><img src="assets/logo-256.png" alt="" width="44" height="44"> Slim Industries</a>
+<nav aria-label="Page"><a href="#projects">Projects</a><a href="mailto:slimindustries.apps@gmail.com">Contact</a></nav>
+</header>
+<section class="hero">
+<h1>Slim apps.<br><em>Heavy lifting.</em></h1>
+<p>Slim Industries is an indie developer. Simple, private apps with no accounts and no ads.</p>
+</section>
+<section id="projects">
+<p class="label">Projects</p>
+<a class="card" href="https://slimindustries.github.io/mule/">
+<img src="assets/mule-icon-nobox.png" alt="" width="84" height="84">
+<div><h2>M.U.L.E. Stash Tracker</h2>
+<p>An unofficial Fallout 76 stash tracker for Android. Every character, every account, one search. No account needed and it works offline.</p>
+<span class="tag">Android &middot; Google Play &rarr;</span></div>
+</a>
+<div style="height:14px"></div>
+<a class="card" href="https://slimindustries.github.io/slim-reaper/">
+<img src="assets/reaper-icon-nobox.png" alt="" width="84" height="84">
+<div><h2>Slim Reaper</h2>
+<p>Image scraper for Windows. Point it at a subreddit or wallpaper site and it harvests the images you want, with rules to filter the rest.</p>
+<span class="tag">Windows &rarr;</span></div>
+</a>
+<div style="height:14px"></div>
+<a class="card" href="https://slimindustries.github.io/slim-takes/">
+<img src="assets/takes-icon.png" alt="" width="84" height="84">
+<div><h2>Slim Takes</h2>
+<p>Video downloader for Windows. Paste a link or grab a whole channel, and Channel Watch pulls new uploads automatically.</p>
+<span class="tag">Windows &rarr;</span></div>
+</a>
+</section>
+<footer>
+<div class="l"><b>Slim Industries</b>
+<a href="mailto:slimindustries.apps@gmail.com">slimindustries.apps@gmail.com</a>
+<a href="https://discord.gg/t7JKtse7TJ">Discord</a></div>
+<p class="r">&copy; 2026 Slim Industries. All rights reserved.</p>
+</footer>
+</div>
+</body></html>
